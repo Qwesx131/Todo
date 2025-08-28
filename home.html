@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do liste</title>
+    <script src="js/todo.js" defer></script>
+    <style>
+        body, ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            flex: 1;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 14px;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #575757;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        /* To-Do list styling */
+        #taskList {
+            margin-top: 15px;
+            list-style: none;
+            padding: 0;
+        }
+
+        #taskList li {
+            background: white;
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #taskList button {
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #taskList button:hover {
+            background: darkred;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="container">
+        <h1>Huskeliste</h1>
+        <p>Skriv din huske liste lige her</p>
+
+        <h2>📝 Min huskeliste</h2>
+        <form id="todoForm">
+            <input type="text" id="taskInput" placeholder="...." required>
+            <button type="submit">Tilføj</button>
+        </form>
+
+        <ul id="taskList"></ul>
+    </div>
+
+</body>
+</html>
